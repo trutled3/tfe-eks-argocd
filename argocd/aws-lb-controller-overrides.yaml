@@ -1,0 +1,9 @@
+clusterName: lab-tfe-eks-cluster
+region: us-east-1
+vpcId: vpc-0171bc9604ed98ef8
+
+serviceAccount:
+  create: true
+  name: aws-load-balancer-controller
+  annotations:
+    eks.amazonaws.com/role-arn: arn:aws:iam::492267476843:role/lab-aws-lb-controller-irsa-role-us-east-1
